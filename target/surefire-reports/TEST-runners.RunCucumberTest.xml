@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="runners.RunCucumberTest" time="47.789" tests="24" errors="0" skipped="0" failures="1">
+  <properties>
+    <property name="cucumber.features" value="src/test/resources/features"/>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Pramud\Pramud\Web\saucedemo-selenium\target\test-classes;C:\Pramud\Pramud\Web\saucedemo-selenium\target\classes;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-api\4.35.0\selenium-api-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-json\4.35.0\selenium-json-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.35.0\selenium-manager-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-http\4.35.0\selenium-http-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.35.0\selenium-remote-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\Pramud.Pasqual\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\Pramud.Pasqual\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Pramud.Pasqual\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-api\1.53.0\opentelemetry-api-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-context\1.53.0\opentelemetry-context-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-common\1.53.0\opentelemetry-common-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.53.0\opentelemetry-exporter-logging-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.53.0\opentelemetry-sdk-common-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.53.0\opentelemetry-sdk-extension-autoconfigure-spi-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.53.0\opentelemetry-sdk-extension-autoconfigure-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.53.0\opentelemetry-sdk-trace-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.53.0\opentelemetry-sdk-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.53.0\opentelemetry-sdk-metrics-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.53.0\opentelemetry-sdk-logs-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\net\bytebuddy\byte-buddy\1.17.6\byte-buddy-1.17.6.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-os\4.35.0\selenium-os-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-support\4.35.0\selenium-support-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-java\7.15.0\cucumber-java-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-core\7.15.0\cucumber-core-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-gherkin\7.15.0\cucumber-gherkin-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.15.0\cucumber-gherkin-messages-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\tag-expressions\6.0.0\tag-expressions-6.0.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-expressions\17.0.1\cucumber-expressions-17.0.1.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\datatable\7.15.0\datatable-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-plugin\7.15.0\cucumber-plugin-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\docstring\7.15.0\docstring-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\ci-environment\10.0.0\ci-environment-10.0.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.15.0\cucumber-junit-platform-engine-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-engine\1.10.1\junit-platform-engine-1.10.1.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-suite\1.10.2\junit-platform-suite-1.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.2\junit-platform-suite-api-1.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.2\junit-platform-suite-engine-1.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.2\junit-platform-suite-commons-1.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.2\junit-platform-launcher-1.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="32"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Colombo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17.0.15+6\bin"/>
+    <property name="sun.java.command" value="C:\Users\Pramud.Pasqual\AppData\Local\Temp\surefire16901489429942189514\surefirebooter-20260528220723706_3.jar C:\Users\Pramud.Pasqual\AppData\Local\Temp\surefire16901489429942189514 2026-05-28T22-07-23_423-jvmRun1 surefire-20260528220723706_1tmp surefire_0-20260528220723706_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Pramud\Pramud\Web\saucedemo-selenium\target\test-classes;C:\Pramud\Pramud\Web\saucedemo-selenium\target\classes;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-api\4.35.0\selenium-api-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-json\4.35.0\selenium-json-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.35.0\selenium-manager-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-http\4.35.0\selenium-http-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.35.0\selenium-remote-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\Pramud.Pasqual\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\Pramud.Pasqual\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Pramud.Pasqual\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-api\1.53.0\opentelemetry-api-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-context\1.53.0\opentelemetry-context-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-common\1.53.0\opentelemetry-common-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.53.0\opentelemetry-exporter-logging-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.53.0\opentelemetry-sdk-common-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.53.0\opentelemetry-sdk-extension-autoconfigure-spi-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.53.0\opentelemetry-sdk-extension-autoconfigure-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.53.0\opentelemetry-sdk-trace-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.53.0\opentelemetry-sdk-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.53.0\opentelemetry-sdk-metrics-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.53.0\opentelemetry-sdk-logs-1.53.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\net\bytebuddy\byte-buddy\1.17.6\byte-buddy-1.17.6.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-os\4.35.0\selenium-os-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\seleniumhq\selenium\selenium-support\4.35.0\selenium-support-4.35.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-java\7.15.0\cucumber-java-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-core\7.15.0\cucumber-core-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-gherkin\7.15.0\cucumber-gherkin-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.15.0\cucumber-gherkin-messages-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\tag-expressions\6.0.0\tag-expressions-6.0.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-expressions\17.0.1\cucumber-expressions-17.0.1.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\datatable\7.15.0\datatable-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-plugin\7.15.0\cucumber-plugin-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\docstring\7.15.0\docstring-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\ci-environment\10.0.0\ci-environment-10.0.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.15.0\cucumber-junit-platform-engine-7.15.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-engine\1.10.1\junit-platform-engine-1.10.1.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-suite\1.10.2\junit-platform-suite-1.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.2\junit-platform-suite-api-1.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.2\junit-platform-suite-engine-1.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.2\junit-platform-suite-commons-1.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.2\junit-platform-launcher-1.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Pramud.Pasqual\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Pramud.Pasqual"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-04-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17.0.15+6"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Pramud\Pramud\Web\saucedemo-selenium"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Pramud.Pasqual\AppData\Local\Temp\surefire16901489429942189514\surefirebooter-20260528220723706_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot Client Compiler"/>
+    <property name="java.runtime.version" value="17.0.15+6"/>
+    <property name="user.name" value="Pramud.Pasqual"/>
+    <property name="headed" value="true"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="OpenJDK Client VM"/>
+    <property name="java.vendor.version" value="Temurin-17.0.15+6"/>
+    <property name="localRepository" value="C:\Users\Pramud.Pasqual\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\PRAMUD~1.PAS\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.15"/>
+    <property name="cucumber.filter.tags" value=""/>
+    <property name="user.dir" value="C:\Pramud\Pramud\Web\saucedemo-selenium"/>
+    <property name="os.arch" value="x86"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17.0.15+6\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Maven\apache-maven-3.9.11\bin;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\dotnet\;C:\src\Flutter_3.41.9\flutter\bin;C:\Program Files\nodejs\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Pramud.Pasqual\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA 2024.2.4\bin;;C:\Users\Pramud.Pasqual\AppData\Local\Programs\Git\cmd;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.3\bin;C:\Users\Pramud.Pasqual\AppData\Local\Programs\Microsoft VS Code\bin;C:\src\Flutter_3.41.9\flutter\bin;C:\Program Files\Java\jdk-17.0.15+6\bin;C:\Users\Pramud.Pasqual\AppData\Roaming\npm;C:\Program Files\Maven\apache-maven-3.9.11\bin;C:\Users\Pramud.Pasqual\AppData\Local\Programs\Antigravity\bin;C:\Users\Pramud.Pasqual\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\Pramud.Pasqual\AppData\Local\Programs\Antigravity IDE\bin;."/>
+    <property name="java.vm.info" value="mixed mode, emulated-client"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="17.0.15+6"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="User Authentication - Successful login with valid credentials" classname="User Authentication" time="3.452">
+    <system-err><![CDATA[May 28, 2026 10:07:24 PM io.cucumber.junit.platform.engine.DiscoverySelectorResolver warnWhenCucumberFeaturesPropertyIsUsed
+WARNING: Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+Please request/upvote/sponsor/ect better support for JUnit 5 discovery selectors.
+See: https://github.com/cucumber/cucumber-jvm/pull/2498
+May 28, 2026 10:07:27 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:07:27 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Authentication - Successful login with valid credentials" classname="User Authentication" time="2.855">
+    <system-out><![CDATA[
+@auth @smoke
+Scenario: Successful login with valid credentials           &amp#27;[90m# src/test/resources/features/auth.feature:8&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is on the login page&amp#27;[0m                       &amp#27;[90m# stepdefinitions.AuthSteps.theUserIsOnTheLoginPage()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user logs in with valid credentials&amp#27;[0m              &amp#27;[90m# stepdefinitions.AuthSteps.theUserLogsInWithValidCredentials()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe user should be redirected to the product catalog&amp#27;[0m &amp#27;[90m# stepdefinitions.AuthSteps.theUserShouldBeRedirectedToTheProductCatalog()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[May 28, 2026 10:08:13 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:13 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Authentication - Login failure with invalid credentials" classname="User Authentication" time="2.695">
+    <system-err><![CDATA[May 28, 2026 10:07:30 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:07:30 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Authentication - Login failure with invalid credentials" classname="User Authentication" time="2.535">
+    <system-out><![CDATA[
+@auth @regression
+Scenario: Login failure with invalid credentials                                                                                       &amp#27;[90m# src/test/resources/features/auth.feature:13&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is on the login page&amp#27;[0m                                                                                                  &amp#27;[90m# stepdefinitions.AuthSteps.theUserIsOnTheLoginPage()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user logs in with invalid credentials&amp#27;[0m                                                                                       &amp#27;[90m# stepdefinitions.AuthSteps.theUserLogsInWithInvalidCredentials()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe user should see an authentication error message &amp#27;[0m&amp#27;[32m&amp#27;[1m"Epic sadface: Username and password do not match any user in this service"&amp#27;[0m &amp#27;[90m# stepdefinitions.AuthSteps.theUserShouldSeeAnAuthenticationErrorMessage(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[May 28, 2026 10:08:16 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:16 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Authentication - Locked out user cannot log in" classname="User Authentication" time="2.652">
+    <system-err><![CDATA[May 28, 2026 10:07:32 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:07:32 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Authentication - Locked out user cannot log in" classname="User Authentication" time="2.686">
+    <system-out><![CDATA[
+@auth @regression
+Scenario: Locked out user cannot log in                                                                          &amp#27;[90m# src/test/resources/features/auth.feature:18&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is on the login page&amp#27;[0m                                                                            &amp#27;[90m# stepdefinitions.AuthSteps.theUserIsOnTheLoginPage()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user attempts to log in as a locked out user&amp#27;[0m                                                          &amp#27;[90m# stepdefinitions.AuthSteps.theUserAttemptsToLogInAsALockedOutUser()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe user should see an authentication error message &amp#27;[0m&amp#27;[32m&amp#27;[1m"Epic sadface: Sorry, this user has been locked out."&amp#27;[0m &amp#27;[90m# stepdefinitions.AuthSteps.theUserShouldSeeAnAuthenticationErrorMessage(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[May 28, 2026 10:08:19 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:19 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Authentication - Protected route requires authentication" classname="User Authentication" time="2.573">
+    <system-err><![CDATA[May 28, 2026 10:07:35 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:07:35 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Authentication - Protected route requires authentication" classname="User Authentication" time="2.821">
+    <failure message="User was not redirected to the login page! Current URL: https://www.saucedemo.com/inventory.html ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: User was not redirected to the login page! Current URL: https://www.saucedemo.com/inventory.html ==> expected: <true> but was: <false>
+	at stepdefinitions.AuthSteps.theUserShouldBeRedirectedToTheLoginPage(AuthSteps.java:68)
+	at ✽.the user should be redirected to the login page(file:///C:/Pramud/Pramud/Web/saucedemo-selenium/src/test/resources/features/auth.feature:25)
+]]></failure>
+    <system-out><![CDATA[
+@auth @regression
+Scenario: Protected route requires authentication                                                                                       &amp#27;[90m# src/test/resources/features/auth.feature:23&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is on the login page&amp#27;[0m                                                                                                   &amp#27;[90m# stepdefinitions.AuthSteps.theUserIsOnTheLoginPage()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user attempts to access the product catalog page directly&amp#27;[0m                                                                    &amp#27;[90m# stepdefinitions.AuthSteps.theUserAttemptsToAccessTheProductCatalogPageDirectly()&amp#27;[0m
+  &amp#27;[31mThen &amp#27;[0m&amp#27;[31mthe user should be redirected to the login page&amp#27;[0m                                                                                  &amp#27;[90m# stepdefinitions.AuthSteps.theUserShouldBeRedirectedToTheLoginPage()&amp#27;[0m
+      &amp#27;[31morg.opentest4j.AssertionFailedError: User was not redirected to the login page! Current URL: https://www.saucedemo.com/inventory.html ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at stepdefinitions.AuthSteps.theUserShouldBeRedirectedToTheLoginPage(AuthSteps.java:68)
+	at âœ½.the user should be redirected to the login page(file:///C:/Pramud/Pramud/Web/saucedemo-selenium/src/test/resources/features/auth.feature:25)
+&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mthe user should see an authentication error message &amp#27;[0m&amp#27;[36m&amp#27;[1m"Epic sadface: You can only access '/inventory.html' when you are logged in."&amp#27;[0m &amp#27;[90m# stepdefinitions.AuthSteps.theUserShouldSeeAnAuthenticationErrorMessage(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[May 28, 2026 10:08:21 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:21 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Authentication - Error recovery after failed login" classname="User Authentication" time="2.882">
+    <system-err><![CDATA[May 28, 2026 10:07:38 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:07:38 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User Authentication - Error recovery after failed login" classname="User Authentication" time="3.346">
+    <system-out><![CDATA[
+@auth @regression
+Scenario: Error recovery after failed login                        &amp#27;[90m# src/test/resources/features/auth.feature:29&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is on the login page&amp#27;[0m                              &amp#27;[90m# stepdefinitions.AuthSteps.theUserIsOnTheLoginPage()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user logs in with invalid credentials&amp#27;[0m                   &amp#27;[90m# stepdefinitions.AuthSteps.theUserLogsInWithInvalidCredentials()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user clears the error and logs in with valid credentials&amp#27;[0m &amp#27;[90m# stepdefinitions.AuthSteps.theUserClearsTheErrorAndLogsInWithValidCredentials()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe user should be redirected to the product catalog&amp#27;[0m        &amp#27;[90m# stepdefinitions.AuthSteps.theUserShouldBeRedirectedToTheProductCatalog()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[May 28, 2026 10:08:24 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:24 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Checkout Flow - Successful checkout flow" classname="Checkout Flow" time="3.489">
+    <system-err><![CDATA[May 28, 2026 10:07:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:07:40 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Checkout Flow - Successful checkout flow" classname="Checkout Flow" time="3.521">
+    <system-out><![CDATA[
+@checkout @smoke
+Scenario: Successful checkout flow                                                                          &amp#27;[90m# src/test/resources/features/checkout.feature:9&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is logged in to the application&amp#27;[0m                                                            &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserIsLoggedInToTheApplication()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user has added &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                                                  &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserHasAddedToTheCart(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user proceeds to checkout&amp#27;[0m                                                                        &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserProceedsToCheckout()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user enters checkout information with first name &amp#27;[0m&amp#27;[32m&amp#27;[1m"John"&amp#27;[0m&amp#27;[32m, last name &amp#27;[0m&amp#27;[32m&amp#27;[1m"Doe"&amp#27;[0m&amp#27;[32m, and postal code &amp#27;[0m&amp#27;[32m&amp#27;[1m"12345"&amp#27;[0m &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserEntersCheckoutInformationWithFirstNameLastNameAndPostalCode(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user reviews the checkout summary&amp#27;[0m                                                                 &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserReviewsTheCheckoutSummary()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user completes the checkout&amp#27;[0m                                                                       &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserCompletesTheCheckout()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe user should see a successful checkout confirmation message&amp#27;[0m                                       &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserShouldSeeASuccessfulCheckoutConfirmationMessage()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[May 28, 2026 10:08:28 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:28 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Checkout Flow - Checkout form validation" classname="Checkout Flow" time="3.883">
+    <system-err><![CDATA[May 28, 2026 10:07:44 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:07:44 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Checkout Flow - Checkout form validation" classname="Checkout Flow" time="4.019">
+    <system-out><![CDATA[
+@checkout @regression
+Scenario: Checkout form validation                                           &amp#27;[90m# src/test/resources/features/checkout.feature:17&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is logged in to the application&amp#27;[0m                             &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserIsLoggedInToTheApplication()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user has added &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                   &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserHasAddedToTheCart(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user proceeds to checkout&amp#27;[0m                                         &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserProceedsToCheckout()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user attempts to continue without entering first name&amp#27;[0m              &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserAttemptsToContinueWithoutEnteringFirstName()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe user should see a checkout error &amp#27;[0m&amp#27;[32m&amp#27;[1m"Error: First Name is required"&amp#27;[0m  &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserShouldSeeACheckoutError(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user enters first name &amp#27;[0m&amp#27;[32m&amp#27;[1m"John"&amp#27;[0m&amp#27;[32m but leaves last name blank&amp#27;[0m          &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserEntersFirstNameButLeavesLastNameBlank(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user attempts to continue&amp#27;[0m                                          &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserAttemptsToContinue()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe user should see a checkout error &amp#27;[0m&amp#27;[32m&amp#27;[1m"Error: Last Name is required"&amp#27;[0m   &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserShouldSeeACheckoutError(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user enters last name &amp#27;[0m&amp#27;[32m&amp#27;[1m"Doe"&amp#27;[0m&amp#27;[32m but leaves postal code blank&amp#27;[0m          &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserEntersLastNameButLeavesPostalCodeBlank(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user attempts to continue&amp#27;[0m                                          &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserAttemptsToContinue()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe user should see a checkout error &amp#27;[0m&amp#27;[32m&amp#27;[1m"Error: Postal Code is required"&amp#27;[0m &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserShouldSeeACheckoutError(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[May 28, 2026 10:08:31 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:31 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Checkout Flow - Checkout cancel flow" classname="Checkout Flow" time="2.873">
+    <system-err><![CDATA[May 28, 2026 10:07:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:07:48 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Checkout Flow - Checkout cancel flow" classname="Checkout Flow" time="3.207">
+    <system-out><![CDATA[
+@checkout @regression
+Scenario: Checkout cancel flow                             &amp#27;[90m# src/test/resources/features/checkout.feature:29&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is logged in to the application&amp#27;[0m           &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserIsLoggedInToTheApplication()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user has added &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserHasAddedToTheCart(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user proceeds to checkout&amp#27;[0m                       &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserProceedsToCheckout()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user cancels checkout&amp#27;[0m                            &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserCancelsCheckout()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe user should be returned to the cart page&amp#27;[0m        &amp#27;[90m# stepdefinitions.CheckoutSteps.theUserShouldBeReturnedToTheCartPage()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[May 28, 2026 10:08:35 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:35 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Product Catalog and Cart Management - Product and cart synchronization" classname="Product Catalog and Cart Management" time="13.125">
+    <system-err><![CDATA[May 28, 2026 10:07:51 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:07:51 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Product Catalog and Cart Management - Product and cart synchronization" classname="Product Catalog and Cart Management" time="12.896">
+    <system-out><![CDATA[
+@cart @smoke
+Scenario: Product and cart synchronization        &amp#27;[90m# src/test/resources/features/product_cart.feature:8&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is logged in to the application&amp#27;[0m  &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserIsLoggedInToTheApplication()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user adds a product to the cart&amp#27;[0m        &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserAddsAProductToTheCart()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart badge should show &amp#27;[0m&amp#27;[32m&amp#27;[1m"1"&amp#27;[0m&amp#27;[32m item&amp#27;[0m        &amp#27;[90m# stepdefinitions.ProductCartSteps.theCartBadgeShouldShowItem(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user removes the product from the cart&amp#27;[0m &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserRemovesTheProductFromTheCart()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart badge should not be displayed&amp#27;[0m     &amp#27;[90m# stepdefinitions.ProductCartSteps.theCartBadgeShouldNotBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[May 28, 2026 10:08:38 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:38 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Product Catalog and Cart Management - Add multiple products and remove one from the cart" classname="Product Catalog and Cart Management" time="2.977">
+    <system-err><![CDATA[May 28, 2026 10:08:04 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:04 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Product Catalog and Cart Management - Add multiple products and remove one from the cart" classname="Product Catalog and Cart Management" time="3.083">
+    <system-out><![CDATA[
+@cart @regression
+Scenario: Add multiple products and remove one from the cart                         &amp#27;[90m# src/test/resources/features/product_cart.feature:15&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is logged in to the application&amp#27;[0m                                     &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserIsLoggedInToTheApplication()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user adds &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m and &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Bolt T-Shirt"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserAddsAndToTheCart(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user views the cart&amp#27;[0m                                                        &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserViewsTheCart()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user removes &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Bolt T-Shirt"&amp#27;[0m&amp#27;[32m from the cart&amp#27;[0m                       &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserRemovesFromTheCart(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart should only contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m                            &amp#27;[90m# stepdefinitions.ProductCartSteps.theCartShouldOnlyContain(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[May 28, 2026 10:08:51 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:51 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Product Catalog and Cart Management - Verify cart total calculation" classname="Product Catalog and Cart Management" time="3.337">
+    <system-err><![CDATA[May 28, 2026 10:08:07 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:07 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Product Catalog and Cart Management - Verify cart total calculation" classname="Product Catalog and Cart Management" time="3.44">
+    <system-out><![CDATA[
+@cart @regression
+Scenario: Verify cart total calculation                                                 &amp#27;[90m# src/test/resources/features/product_cart.feature:22&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is logged in to the application&amp#27;[0m                                        &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserIsLoggedInToTheApplication()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user adds the following products to the cart:&amp#27;[0m                                &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserAddsTheFollowingProductsToTheCart(java.util.List<java.lang.String>)&amp#27;[0m
+    | Sauce Labs Backpack     |
+    | Sauce Labs Bolt T-Shirt |
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user completes the first step of checkout with valid information&amp#27;[0m              &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserCompletesTheFirstStepOfCheckoutWithValidInformation()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe checkout summary should display the correct item total, tax, and grand total&amp#27;[0m &amp#27;[90m# stepdefinitions.ProductCartSteps.theCheckoutSummaryShouldDisplayTheCorrectItemTotalTaxAndGrandTotal()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[May 28, 2026 10:08:54 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:54 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Product Catalog and Cart Management - Cart persists across navigation" classname="Product Catalog and Cart Management" time="2.82">
+    <system-err><![CDATA[May 28, 2026 10:08:10 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:10 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Product Catalog and Cart Management - Cart persists across navigation" classname="Product Catalog and Cart Management" time="2.965">
+    <system-out><![CDATA[
+@cart @regression
+Scenario: Cart persists across navigation                                   &amp#27;[90m# src/test/resources/features/product_cart.feature:30&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is logged in to the application&amp#27;[0m                            &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserIsLoggedInToTheApplication()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user adds &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                      &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserAddsToTheCart(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user navigates to the details page for &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sauce Labs Fleece Jacket"&amp#27;[0m &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserNavigatesToTheDetailsPageFor(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart badge should still show &amp#27;[0m&amp#27;[32m&amp#27;[1m"1"&amp#27;[0m&amp#27;[32m item&amp#27;[0m                            &amp#27;[90m# stepdefinitions.ProductCartSteps.theCartBadgeShouldShowItem(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user returns to the product catalog&amp#27;[0m                              &amp#27;[90m# stepdefinitions.ProductCartSteps.theUserReturnsToTheProductCatalog()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart badge should still show &amp#27;[0m&amp#27;[32m&amp#27;[1m"1"&amp#27;[0m&amp#27;[32m item&amp#27;[0m                            &amp#27;[90m# stepdefinitions.ProductCartSteps.theCartBadgeShouldShowItem(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[May 28, 2026 10:08:58 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 133
+May 28, 2026 10:08:58 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 133.0.6943.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>

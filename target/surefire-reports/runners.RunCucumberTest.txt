@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------
+Test set: runners.RunCucumberTest
+-------------------------------------------------------------------------------
+Tests run: 24, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 47.79 s <<< FAILURE! -- in runners.RunCucumberTest
+User Authentication.User Authentication - Protected route requires authentication -- Time elapsed: 2.821 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: User was not redirected to the login page! Current URL: https://www.saucedemo.com/inventory.html ==> expected: <true> but was: <false>
+	at stepdefinitions.AuthSteps.theUserShouldBeRedirectedToTheLoginPage(AuthSteps.java:68)
+	at ✽.the user should be redirected to the login page(file:///C:/Pramud/Pramud/Web/saucedemo-selenium/src/test/resources/features/auth.feature:25)
+
